@@ -1,0 +1,21 @@
+# Configurazioni e credenziali locali
+.env
+.env.*
+*.pem
+*.key
+*.credentials.json
+credentials/
+.claude/settings.local.json
+
+# Materiale di lavoro privato
+private/
+contacts/
+*.csv
+*.xlsx
+*.local.md
+
+# File temporanei
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
