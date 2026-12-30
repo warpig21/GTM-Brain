@@ -68,7 +68,3 @@ GTM Brain/
         ├── setup/
         └── weekly-update/
 ```
-
-## Origine
-
-La struttura delle cartelle è ispirata a [GTM-Agency di Stefano Martiradonna](https://github.com/stefanomartiradonna/GTM-Agency). I testi, i modelli e le istruzioni delle skill sono stati riscritti per un uso generale.
